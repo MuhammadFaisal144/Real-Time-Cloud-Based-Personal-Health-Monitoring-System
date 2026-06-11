@@ -1,0 +1,5 @@
+{
+  "name": "HealthPulse AI",
+  "description": "A comprehensive health monitoring system that tracks heart rate and blood pressure, storing data in Firebase and providing AI-powered health insights using Gemini.",
+  "requestFramePermissions": []
+}
